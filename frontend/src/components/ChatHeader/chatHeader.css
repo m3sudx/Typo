@@ -59,7 +59,7 @@
 .header-action-btn:hover {
   background-color: var(--color-bg-primary);
   color: var(--color-text-primary);
-  border-color: #D4D4D8;
+  border-color: var(--color-text-muted);
 }
 
 .header-action-btn.logout {
@@ -68,9 +68,9 @@
 }
 
 .header-action-btn.logout:hover {
-  background-color: #FEE2E2;
+  background-color: rgba(220, 38, 38, 0.12);
   color: var(--color-error);
-  border-color: #FECACA;
+  border-color: rgba(220, 38, 38, 0.3);
 }
 
 @media (max-width: 768px) {

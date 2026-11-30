@@ -71,9 +71,9 @@
 .chat-error {
   margin: 16px 0;
   padding: 12px 16px;
-  border: 1px solid #FECACA;
+  border: 1px solid rgba(220, 38, 38, 0.3);
   border-radius: var(--radius-md);
-  background-color: #FEF2F2;
+  background-color: rgba(220, 38, 38, 0.1);
   color: var(--color-error);
   font-size: 13.5px;
   line-height: 1.5;
