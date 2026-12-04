@@ -118,7 +118,7 @@
   flex-direction: column;
   justify-content: center;
   box-sizing: border-box;
-  background-color: #FFFFFF;
+  background-color: var(--color-surface);
 }
 
 .auth-header {
@@ -152,7 +152,7 @@
   height: 38px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
-  background-color: #FFFFFF;
+  background-color: var(--color-surface);
   color: var(--color-text-primary);
   font-size: 13px;
   font-weight: 500;
@@ -162,7 +162,7 @@
 
 .social-auth-btn:hover {
   background-color: var(--color-bg-primary);
-  border-color: #D4D4D8;
+  border-color: var(--color-text-muted);
 }
 
 .social-icon {
@@ -233,7 +233,7 @@
 }
 
 .form-field input:focus {
-  background-color: #FFFFFF;
+  background-color: var(--color-surface);
   border-color: var(--color-accent);
   box-shadow: 0 0 0 3px var(--color-accent-light);
   outline: none;
@@ -274,14 +274,14 @@
 }
 
 .auth-error {
-  background-color: #FEF2F2;
-  border: 1px solid #FECACA;
+  background-color: rgba(220, 38, 38, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.3);
   color: var(--color-error);
 }
 
 .auth-success {
-  background-color: #F0FDF4;
-  border: 1px solid #BBF7D0;
+  background-color: rgba(22, 163, 74, 0.1);
+  border: 1px solid rgba(22, 163, 74, 0.3);
   color: var(--color-success);
 }
 

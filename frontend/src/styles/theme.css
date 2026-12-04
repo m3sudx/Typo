@@ -36,6 +36,7 @@
 
 /* ─── Dark Mode ─── */
 [data-theme="dark"] {
+  color-scheme: dark;
   --color-bg-primary: #0F0F13;
   --color-sidebar-bg: #18181F;
   --color-surface: #1C1C24;
@@ -92,6 +93,7 @@ button {
 input, textarea, select {
   font-family: inherit;
   font-size: inherit;
+  color: inherit;
 }
 
 button:focus-visible, input:focus-visible, textarea:focus-visible {

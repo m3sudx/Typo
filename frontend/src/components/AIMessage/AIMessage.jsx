@@ -2,9 +2,10 @@ import { useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
-import { oneLight } from "react-syntax-highlighter/dist/esm/styles/prism";
+import { oneLight, oneDark } from "react-syntax-highlighter/dist/esm/styles/prism";
 import { Copy, Check } from "lucide-react";
 
+import { useTheme } from "../../context/ThemeContext";
 import "./aiMessage.css";
 
 export default function AIMessage({ message }) {
@@ -46,6 +47,7 @@ export default function AIMessage({ message }) {
 
 function CodeBlock({ language, code }) {
   const [copied, setCopied] = useState(false);
+  const { theme } = useTheme();
 
   const handleCopy = async () => {
     try {
@@ -88,12 +90,12 @@ function CodeBlock({ language, code }) {
 
       <SyntaxHighlighter
         language={language}
-        style={oneLight}
+        style={theme === "dark" ? oneDark : oneLight}
         PreTag="div"
         customStyle={{
           margin: 0,
           padding: "16px 18px",
-          background: "#F8F9FC",
+          background: "var(--color-code-bg)",
           fontSize: "13.5px",
           lineHeight: "1.65",
           fontFamily: "var(--font-mono)",
